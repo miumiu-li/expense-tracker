@@ -19,4 +19,6 @@
 
 Импортируйте репозиторий в Vercel, оставьте команду сборки `npm run build` и добавьте переменные `VITE_SUPABASE_URL` и `VITE_SUPABASE_PUBLISHABLE_KEY` в настройках проекта. После публикации добавьте URL Vercel в Site URL и список разрешённых Redirect URLs в Supabase Auth.
 
+Production-ветка — `main`: каждый push в неё запускает новый deployment в Vercel.
+
 Publishable key предназначен для клиентского приложения; доступ к строкам ограничивают политики RLS. Не помещайте `secret` или `service_role` key в приложение или переменные `VITE_*`.
